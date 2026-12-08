@@ -1,0 +1,13 @@
+﻿field,arabic_name,unit_or_format,description
+date,تاريخ الرصد,YYYY-MM-DD,تاريخ اصطناعي يومي
+governorate,المحافظة,Text,اسم المحافظة
+latitude / longitude,الإحداثيات,Decimal degrees,إحداثيات تقريبية لمركز المحافظة
+temperature_c,درجة الحرارة,°C,قيمة اصطناعية
+relative_humidity_pct,الرطوبة النسبية,%,قيمة اصطناعية
+wind_speed_kmh,سرعة الرياح,km/h,قيمة اصطناعية
+wind_direction_deg,اتجاه الرياح,0–359°,قيمة اصطناعية
+pressure_hpa,الضغط الجوي,hPa,قيمة اصطناعية
+aqi,مؤشر جودة الهواء,0–300,قيمة تدريبية مبسطة وليست قياساً رسمياً
+dust_event_label,حدوث عاصفة غبارية,0/1,وسم اصطناعي للتدريب فقط
+ndvi,مؤشر الغطاء النباتي,-1 to 1,قيم NDVI اصطناعية وليست مستخرجة من صور فضائية
+vegetation_cover_proxy_pct,مؤشر تقريبي للغطاء النباتي,%,تحويل توضيحي من NDVI وليس قياساً ميدانياً
