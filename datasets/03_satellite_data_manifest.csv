@@ -1,0 +1,145 @@
+capture_date,governorate,latitude,longitude,sample_type,note,suggested_index
+2024-01-01,Baghdad,33.3152,44.3661,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-04-01,Baghdad,33.3152,44.3661,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-07-01,Baghdad,33.3152,44.3661,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-10-01,Baghdad,33.3152,44.3661,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-01-01,Baghdad,33.3152,44.3661,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-04-01,Baghdad,33.3152,44.3661,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-07-01,Baghdad,33.3152,44.3661,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-10-01,Baghdad,33.3152,44.3661,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-01-01,Basra,30.5085,47.7804,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-04-01,Basra,30.5085,47.7804,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-07-01,Basra,30.5085,47.7804,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-10-01,Basra,30.5085,47.7804,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-01-01,Basra,30.5085,47.7804,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-04-01,Basra,30.5085,47.7804,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-07-01,Basra,30.5085,47.7804,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-10-01,Basra,30.5085,47.7804,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-01-01,Anbar,33.42,43.3,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-04-01,Anbar,33.42,43.3,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-07-01,Anbar,33.42,43.3,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-10-01,Anbar,33.42,43.3,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-01-01,Anbar,33.42,43.3,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-04-01,Anbar,33.42,43.3,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-07-01,Anbar,33.42,43.3,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-10-01,Anbar,33.42,43.3,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-01-01,Nineveh,36.34,43.13,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-04-01,Nineveh,36.34,43.13,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-07-01,Nineveh,36.34,43.13,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-10-01,Nineveh,36.34,43.13,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-01-01,Nineveh,36.34,43.13,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-04-01,Nineveh,36.34,43.13,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-07-01,Nineveh,36.34,43.13,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-10-01,Nineveh,36.34,43.13,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-01-01,Najaf,32.0,44.33,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-04-01,Najaf,32.0,44.33,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-07-01,Najaf,32.0,44.33,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-10-01,Najaf,32.0,44.33,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-01-01,Najaf,32.0,44.33,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-04-01,Najaf,32.0,44.33,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-07-01,Najaf,32.0,44.33,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-10-01,Najaf,32.0,44.33,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-01-01,Karbala,32.616,44.024,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-04-01,Karbala,32.616,44.024,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-07-01,Karbala,32.616,44.024,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-10-01,Karbala,32.616,44.024,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-01-01,Karbala,32.616,44.024,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-04-01,Karbala,32.616,44.024,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-07-01,Karbala,32.616,44.024,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-10-01,Karbala,32.616,44.024,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-01-01,Wasit,32.5,45.82,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-04-01,Wasit,32.5,45.82,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-07-01,Wasit,32.5,45.82,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-10-01,Wasit,32.5,45.82,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-01-01,Wasit,32.5,45.82,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-04-01,Wasit,32.5,45.82,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-07-01,Wasit,32.5,45.82,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-10-01,Wasit,32.5,45.82,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-01-01,Dhi Qar,31.05,46.26,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-04-01,Dhi Qar,31.05,46.26,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-07-01,Dhi Qar,31.05,46.26,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-10-01,Dhi Qar,31.05,46.26,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-01-01,Dhi Qar,31.05,46.26,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-04-01,Dhi Qar,31.05,46.26,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-07-01,Dhi Qar,31.05,46.26,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-10-01,Dhi Qar,31.05,46.26,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-01-01,Maysan,31.84,47.14,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-04-01,Maysan,31.84,47.14,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-07-01,Maysan,31.84,47.14,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-10-01,Maysan,31.84,47.14,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-01-01,Maysan,31.84,47.14,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-04-01,Maysan,31.84,47.14,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-07-01,Maysan,31.84,47.14,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-10-01,Maysan,31.84,47.14,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-01-01,Diyala,33.75,44.63,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-04-01,Diyala,33.75,44.63,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-07-01,Diyala,33.75,44.63,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-10-01,Diyala,33.75,44.63,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-01-01,Diyala,33.75,44.63,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-04-01,Diyala,33.75,44.63,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-07-01,Diyala,33.75,44.63,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-10-01,Diyala,33.75,44.63,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-01-01,Kirkuk,35.47,44.39,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-04-01,Kirkuk,35.47,44.39,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-07-01,Kirkuk,35.47,44.39,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-10-01,Kirkuk,35.47,44.39,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-01-01,Kirkuk,35.47,44.39,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-04-01,Kirkuk,35.47,44.39,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-07-01,Kirkuk,35.47,44.39,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-10-01,Kirkuk,35.47,44.39,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-01-01,Erbil,36.19,44.01,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-04-01,Erbil,36.19,44.01,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-07-01,Erbil,36.19,44.01,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-10-01,Erbil,36.19,44.01,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-01-01,Erbil,36.19,44.01,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-04-01,Erbil,36.19,44.01,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-07-01,Erbil,36.19,44.01,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-10-01,Erbil,36.19,44.01,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-01-01,Sulaymaniyah,35.56,45.44,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-04-01,Sulaymaniyah,35.56,45.44,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-07-01,Sulaymaniyah,35.56,45.44,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-10-01,Sulaymaniyah,35.56,45.44,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-01-01,Sulaymaniyah,35.56,45.44,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-04-01,Sulaymaniyah,35.56,45.44,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-07-01,Sulaymaniyah,35.56,45.44,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-10-01,Sulaymaniyah,35.56,45.44,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-01-01,Duhok,36.87,42.95,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-04-01,Duhok,36.87,42.95,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-07-01,Duhok,36.87,42.95,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-10-01,Duhok,36.87,42.95,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-01-01,Duhok,36.87,42.95,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-04-01,Duhok,36.87,42.95,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-07-01,Duhok,36.87,42.95,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-10-01,Duhok,36.87,42.95,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-01-01,Babil,32.47,44.43,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-04-01,Babil,32.47,44.43,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-07-01,Babil,32.47,44.43,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-10-01,Babil,32.47,44.43,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-01-01,Babil,32.47,44.43,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-04-01,Babil,32.47,44.43,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-07-01,Babil,32.47,44.43,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-10-01,Babil,32.47,44.43,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-01-01,Qadisiyah,31.99,44.92,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-04-01,Qadisiyah,31.99,44.92,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-07-01,Qadisiyah,31.99,44.92,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-10-01,Qadisiyah,31.99,44.92,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-01-01,Qadisiyah,31.99,44.92,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-04-01,Qadisiyah,31.99,44.92,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-07-01,Qadisiyah,31.99,44.92,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-10-01,Qadisiyah,31.99,44.92,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-01-01,Muthanna,31.31,45.28,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-04-01,Muthanna,31.31,45.28,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-07-01,Muthanna,31.31,45.28,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-10-01,Muthanna,31.31,45.28,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-01-01,Muthanna,31.31,45.28,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-04-01,Muthanna,31.31,45.28,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-07-01,Muthanna,31.31,45.28,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-10-01,Muthanna,31.31,45.28,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-01-01,Salah al-Din,34.61,43.68,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-04-01,Salah al-Din,34.61,43.68,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-07-01,Salah al-Din,34.61,43.68,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2024-10-01,Salah al-Din,34.61,43.68,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-01-01,Salah al-Din,34.61,43.68,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-04-01,Salah al-Din,34.61,43.68,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-07-01,Salah al-Din,34.61,43.68,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
+2025-10-01,Salah al-Din,34.61,43.68,SYNTHETIC_SAMPLE_ONLY,Replace with Sentinel-2/Landsat imagery for real analysis,NDVI
